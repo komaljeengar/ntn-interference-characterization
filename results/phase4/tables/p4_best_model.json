@@ -1,0 +1,22 @@
+{
+  "best_overall_model": "XGBoost",
+  "best_classical": "XGBoost",
+  "best_deep": "CNN-LSTM",
+  "selected_by": "validation macro-F1",
+  "val_macro_f1": {
+    "KNN": 0.5418333407739737,
+    "SVM": 0.6907806358418693,
+    "RF": 0.6994820562964246,
+    "XGBoost": 0.7198717251530141,
+    "CNN": 0.6764876395129263,
+    "CNN-LSTM": 0.7034389881093155
+  },
+  "test_macro_f1": {
+    "KNN": 0.552962721041774,
+    "SVM": 0.6867334545423386,
+    "RF": 0.6901840923970323,
+    "XGBoost": 0.7054253022621093,
+    "CNN": 0.6802671698247319,
+    "CNN-LSTM": 0.7050724093701297
+  }
+}

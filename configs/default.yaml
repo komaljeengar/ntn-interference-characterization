@@ -1,0 +1,65 @@
+# Global configuration for the NTN interference characterization project.
+# All numeric values are written in plain decimal notation so that YAML 1.1
+# parsers read them as numbers.
+
+seed: 20251117
+
+signal:
+  fs_hz: 5000000.0              # sample rate (5 MSPS)
+  sps: 8                        # samples per symbol -> Rs = 625 ksym/s
+  rrc_beta: 0.35                # RRC roll-off -> occupied BW = Rs(1+beta) = 843.75 kHz
+  rrc_span_symbols: 10
+  modulations: [qpsk, 16qam]    # one chosen at random per frame
+  frame_len_samples: 1024       # 128 symbols, 204.8 us
+  fc_hz: 2000000000.0           # S-band carrier used for Doppler (2.0 GHz)
+  guard_symbols: 24             # extra symbols on each side, cropped after timing offset
+
+channel:
+  cfo_ppm_max: 2.0              # residual LO mismatch U[-2, +2] ppm of fc (about +/-4 kHz)
+  elevation_deg: [10.0, 90.0]   # elevation drawn uniformly per frame
+  max_doppler_spread_hz: [5.0, 200.0]  # diffuse-component (terminal mobility) Doppler spread
+  timing_int_max_samples: 31    # integer timing offset U{0..31} samples (up to 4 symbols)
+  n_sinusoids: 16               # sum-of-sinusoids terms for the diffuse Rician component
+  platforms:
+    LEO:
+      kind: orbit
+      altitude_m: 600000.0
+      k_factor_db: [5.0, 15.0]
+    MEO:
+      kind: orbit
+      altitude_m: 10000000.0
+      k_factor_db: [8.0, 15.0]
+    GEO:
+      kind: geostationary
+      altitude_m: 35786000.0
+      residual_doppler_hz: 5.0  # station-keeping residual, U[-5, +5] Hz
+      k_factor_db: [10.0, 20.0]
+    HAPS:
+      kind: aerial
+      altitude_m: [20000.0, 20000.0]
+      speed_mps: [0.0, 30.0]    # station-keeping drift
+      accel_mps2: 0.1
+      k_factor_db: [3.0, 12.0]
+    UAV:
+      kind: aerial
+      altitude_m: [100.0, 1000.0]
+      speed_mps: [0.0, 30.0]
+      accel_mps2: 2.0
+      k_factor_db: [0.0, 10.0]
+
+interference:
+  band_limit_hz: 2000000.0      # every interferer is kept inside +/-2.0 MHz
+  sir_db: [-5.0, 10.0]          # C2-C7
+  sir_strong_db: [-20.0, -10.0] # C8
+  mixed_n_sources: [2, 3]
+
+dataset:
+  frames_per_class: 5000
+  frames_per_class_quick: 200
+  snr_db: [-20.0, 20.0, 2.0]    # start, stop (inclusive), step -> 21 levels
+  split: [0.70, 0.15, 0.15]
+  tolerance_db: 0.1
+
+severity:
+  low_max_db: 2.0               # SINR loss < 2 dB -> Low
+  moderate_max_db: 5.0          # 2-5 dB -> Moderate, > 5 dB -> High

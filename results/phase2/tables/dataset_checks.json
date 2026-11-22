@@ -1,0 +1,65 @@
+{
+  "n_frames": 40000,
+  "frames_per_class": {
+    "0": 5000,
+    "1": 5000,
+    "2": 5000,
+    "3": 5000,
+    "4": 5000,
+    "5": 5000,
+    "6": 5000,
+    "7": 5000
+  },
+  "class_balance_exact": true,
+  "snr_levels": 21,
+  "frames_per_class_per_snr_min": 238,
+  "frames_per_class_per_snr_max": 239,
+  "snr_abs_error_max_db": 3.552713678800501e-15,
+  "sir_abs_error_max_db": 3.9968028886505635e-15,
+  "snr_within_tolerance_fraction": 1.0,
+  "sir_within_tolerance_fraction": 1.0,
+  "tolerance_db": 0.1,
+  "reproduced_frames": 50,
+  "reproduced_bit_identical": 50,
+  "iq_nan_count": 0,
+  "iq_inf_count": 0,
+  "seeds_unique": true,
+  "c1_frames": 5000,
+  "c1_has_interference_false": true,
+  "c1_sir_is_plus_inf": true,
+  "c1_inr_is_minus_inf": true,
+  "c1_p_interf_zero": true,
+  "c1_severity_low": true,
+  "non_c1_all_finite_sir": true,
+  "strong_sir_range_db": [
+    -19.997914651552986,
+    -10.000797751450044
+  ],
+  "other_sir_range_db": [
+    -4.999729161063298,
+    9.999528366541304
+  ],
+  "splits_disjoint": true,
+  "splits_cover_all": true,
+  "split_fraction_per_cell": {
+    "train": {
+      "min": 0.698744769874477,
+      "max": 0.7016806722689075,
+      "n": 28056
+    },
+    "val": {
+      "min": 0.1506276150627615,
+      "max": 0.15126050420168066,
+      "n": 6048
+    },
+    "test": {
+      "min": 0.14705882352941177,
+      "max": 0.1506276150627615,
+      "n": 5896
+    }
+  },
+  "design_matches_labels": true,
+  "all_passed": true,
+  "mode": "full",
+  "generation_seconds": 9.006110250018537
+}

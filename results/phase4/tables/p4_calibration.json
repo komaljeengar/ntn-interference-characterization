@@ -1,0 +1,19 @@
+{
+  "best_model": "XGBoost",
+  "selected_by": "validation macro-F1 over all six models",
+  "temperature": 0.9946601273992164,
+  "ece_test_raw": 0.02601573826540437,
+  "ece_test_calibrated": 0.026251799635477937,
+  "mean_confidence_raw": 0.7210142612457275,
+  "mean_confidence_calibrated": 0.7219032049179077,
+  "test_accuracy": 0.7091248303934871,
+  "n_bins": 15,
+  "ece_test_all_models": {
+    "KNN": 0.08314048884420402,
+    "SVM": "nan",
+    "RF": 0.1357611092301053,
+    "XGBoost": 0.02601573826540437,
+    "CNN": 0.03238253354813947,
+    "CNN-LSTM": 0.029674829467827776
+  }
+}

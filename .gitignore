@@ -1,0 +1,25 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data and large artefacts (rebuilt from the scripts)
+data/
+*.h5
+*.npz
+results/**/models/
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Interactive demo outputs
+results/phase5/demo/
+
+# Quick smoke-run outputs (run_all.py --quick)
+results_quick/

@@ -1,0 +1,6 @@
+type,adjacent,co-channel,grid,partial
+bt,0,0,8483,0
+lte,2837,2708,0,2890
+nb,1307,7297,0,0
+wb,0,8090,0,428
+wifi,227,3277,0,5021

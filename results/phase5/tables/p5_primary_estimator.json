@@ -1,0 +1,14 @@
+{
+  "primary_estimator": "B",
+  "selected_by": "validation in-band SINR MAE",
+  "val_sinr_mae_db": {
+    "A_pred": 3.947562993307037,
+    "B": 1.4639763835731994
+  },
+  "val_inr_mae_db": {
+    "A_pred": 6.605685492066248,
+    "B": 4.0260854587042845
+  },
+  "identification_accuracy_test": 0.7091248303934871,
+  "A_pred_ms_per_frame": 0.5145601748674918
+}

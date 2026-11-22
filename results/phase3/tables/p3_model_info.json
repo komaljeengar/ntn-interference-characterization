@@ -1,0 +1,22 @@
+{
+  "KNN": {
+    "model_size": 2356704.0,
+    "model_size_unit": "stored training values",
+    "has_probabilities": true
+  },
+  "SVM": {
+    "model_size": 1579578.0,
+    "model_size_unit": "support-vector values",
+    "has_probabilities": false
+  },
+  "RF": {
+    "model_size": 3934952.0,
+    "model_size_unit": "tree nodes",
+    "has_probabilities": true
+  },
+  "XGBoost": {
+    "model_size": 526390.0,
+    "model_size_unit": "tree nodes",
+    "has_probabilities": true
+  }
+}

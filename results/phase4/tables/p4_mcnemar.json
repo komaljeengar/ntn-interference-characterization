@@ -1,0 +1,12 @@
+{
+  "n": 5896,
+  "a_right_b_wrong": 458,
+  "a_wrong_b_right": 495,
+  "chi2": 1.359916054564533,
+  "p_value_chi2": 0.24355203059384367,
+  "p_value_exact": 0.243537241515566,
+  "model_a": "CNN-LSTM",
+  "model_b": "XGBoost",
+  "accuracy_a": 0.7028493894165536,
+  "accuracy_b": 0.7091248303934871
+}

@@ -1,0 +1,28 @@
+{
+  "n_frames": 1600,
+  "severity_counts": {
+    "Low": 866,
+    "High": 563,
+    "Moderate": 171
+  },
+  "platform_counts": {
+    "MEO": 361,
+    "GEO": 336,
+    "LEO": 313,
+    "UAV": 310,
+    "HAPS": 280
+  },
+  "modulation_counts": {
+    "16qam": 827,
+    "qpsk": 773
+  },
+  "inr_thresholds_db": {
+    "low_moderate": -2.329234333362482,
+    "moderate_high": 3.3491146137323033
+  },
+  "snr_inband_minus_snr_db_clean": {
+    "mean": 9.04223121,
+    "std": 0.34554043470985174
+  },
+  "max_abs_total_offset_hz": 48990.71000000001
+}

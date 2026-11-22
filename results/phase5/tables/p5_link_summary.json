@@ -1,0 +1,54 @@
+{
+  "primary_estimator": "B",
+  "severity_accuracy": 0.9153663500678426,
+  "severity_macro_f1": 0.8322907412659801,
+  "severity_accuracy_A": 0.8721166892808684,
+  "severity_confusion": [
+    [
+      3088,
+      85,
+      10
+    ],
+    [
+      170,
+      349,
+      77
+    ],
+    [
+      24,
+      133,
+      1960
+    ]
+  ],
+  "severity_confusion_A": [
+    [
+      2888,
+      174,
+      121
+    ],
+    [
+      165,
+      270,
+      161
+    ],
+    [
+      74,
+      59,
+      1984
+    ]
+  ],
+  "inr_thresholds_db": [
+    -2.329234333362482,
+    3.3491146137323033
+  ],
+  "genie_ber_overall": 0.19586726785693578,
+  "genie_bits_total": 2069672,
+  "mean_acm_tput_loss_true_pct": 34.78982159024938,
+  "mean_acm_tput_loss_est_pct": 35.01615564653988,
+  "acm_tput_loss_mae_pct_points": 7.576825324602926,
+  "mean_se_loss_true_pct": 29.88478180895019,
+  "mean_se_loss_est_pct": 29.92997115243695,
+  "modcod_agreement_pct": 56.02103120759837,
+  "sweep_frames": 253000,
+  "sweep_points_reliable": 231
+}
